@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head style="background-color: black">
+    <link rel="icon" type="text/css" href="logo.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FORZA HORIZON HUB</title>
+
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+
+<body bgcolor="black">
+
+    <header>
+        <nav>
+            <a href="file:///E:/My%20webs/fh/home.html">HOME</a>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    
+
+    <!-- GAME SELECTION SECTION -->
+    <section class="container">
+
+        <h1>CHOOSE YOUR HORIZON</h1>
+
+       <div class="game-selector-btns">
+
+    <a href="index.html" class="game-btn" style="background-color: violet">
+        FORZA HORIZON 5 (MEXICO)
+    </a>
+
+    <a href="fh6.html" class="game-btn" style="background-color: violet">
+        FORZA HORIZON 6 (JAPAN)
+    </a>
+
+</div>
+
+        <!-- CURRENT GAME INFORMATION -->
+        <div class="game-display-card">
+
+            <p class="game-label" style="font-size: 23px; color: red;">
+                CURRENT GAME
+            </p>
+
+            <u style="font-size: 45px; color: blue;">
+                FORZA HORIZON 5
+            </u>
+
+        </div>
+
+
+        <p>
+            <h1 style="font-family: Calibri; font-size: 30px; color: teal;">
+                Explore the vibrant and ever-evolving open-world landscapes
+                of Mexico, from deserts and jungles to ancient ruins and
+                beautiful coastlines.
+            </h1>
+        </p>
+
+
+        <center>
+            <img src="fh5.jfif" class="game-image" alt="Forza Horizon 5">
+        </center>
+
+        <br>
+
+
+        <!-- INFORMATION BOXES -->
+        <div class="info-grid">
+
+            <div class="info-box" onclick="showContent('map')">
+                <h3>MAP AND WORLD</h3>
+                <p>Explore the map and discover different locations.</p>
+            </div>
+
+            <div class="info-box" onclick="showContent('editions')">
+                <h3>FORZA EDITIONS</h3>
+                <p>Explore the amazing cars available in the game.</p>
+            </div>
+
+            <div class="info-box" onclick="showContent('barn')">
+                <h3>BARN FINDS</h3>
+                <p>Discover hidden classic cars.</p>
+            </div>
+
+            <div class="info-box" onclick="showContent('rewards')">
+                <h3>ACCOLADE REWARDS</h3>
+                <p>Complete challenges and unlock rewards.</p>
+            </div>
+
+        </div>
+
+
+        <!-- CONTENT DISPLAY -->
+        <div id="content-display" class="content-display">
+
+            <h2>WELCOME TO FORZA HORIZON HUB</h2>
+
+            <p>Click an information box above to explore!</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- FEATURED CARS SECTION -->
+    <section class="featured-cars">
+
+        <center>
+            <h5 style="font-size: 32px; color: red; text-underline-position: middle; font-weight: bolder;"><u>DLC CARS</u>
+                
+            </h5>
+        </center>
+
+        <div class="car-grid">
+
+            <div class="car-card">
+                <img src="lambo.jpg" class="car-image" alt="lamborghini Essenza">
+                <h3>LAMBORGHINI ESSENZA</h3>
+            </div>
+
+            <div class="car-card">
+                <img src="blade.webp" class="car-image" alt="Hot Wheels Bad to the Blade">
+                <h3>HOT WHEELS BAD TO THE BLADE</h3>
+            </div>
+
+            <div class="car-card">
+                <img src="M8.jpg" class="car-image" alt="BMW Msport m8 GTE">
+                <h3>BMW MSPORT M8 GTE</h3>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- JAVASCRIPT -->
+    <script>
+
+        function showContent(category) {
+
+            const display = document.getElementById("content-display");
+
+
+            // MAP AND WORLD
+            if (category === "map") {
+
+                display.innerHTML = `
+                    <h2>MAP AND WORLD</h2>
+
+                    <p>Explore the world of Forza Horizon.</p>
+
+                    <div class="map-grid">
+
+                        <div class="map-card">
+                            <img src="volcano.webp" alt="La Gran Caldera">
+
+                            <h3>LA GRAN CALDERA</h3>
+
+                            <p>Explore this massive volcano.</p>
+                        </div>
+
+
+                        <div class="map-card">
+                            <img src="town.avif" alt="Guanajuato">
+
+                            <h3>GUANAJUATO</h3>
+
+                            <p>Explore the streets of this Mexican city.</p>
+                        </div>
+
+
+                        <div class="map-card">
+                            <img src="tulum.webp" alt="Ek Balam">
+
+                            <h3>EK BALAM</h3>
+
+                            <p>Explore the ancient ruins.</p>
+                        </div>
+
+                    </div>
+                `;
+
+            }
+
+
+            // ACCOLADE REWARDS
+           
+
+            // FORZA EDITIONS
+           
+
+
+            // BARN FINDS
+            else if (category === "barn") {
+
+                display.innerHTML = `
+                    <h2>BARN FINDS</h2>
+
+                <p>Check the unique cars of Forza Horizon.</p>
+
+                    <div class="barn-finds-grid">
+
+
+                        <div class="barn-find-card">
+                            <img src="f40.webp" alt="Ferrari F40 Competizione">
+
+                            <h3>FERRARI F40 COMPETIZIONE</h3>
+
+                            <p>Discover this hidden classic car.</p>
+                        </div>
+
+
+                        <div class="barn-find-card">
+                            <img src="jimmy.webp" alt="GMC Jimmy">
+
+                            <h3>GMC JIMMY</h3>
+
+                            <p>Explore the world to find this vehicle.</p>
+                        </div>
+
+
+                        <div class="barn-find-card">
+                            <img src="jag.webp" alt="Jaguar XJR-15">
+
+                            <h3>JAGUAR XJR-15</h3>
+
+                            <p>Restore another hidden automotive treasure.</p>
+                        </div>
+
+                    </div>
+                `;
+              
+
+            }
+  else if (category === "editions") {
+
+    display.innerHTML = `
+        <h2>FORZA EDITIONS</h2>
+
+        <p>Check the unique cars of Forza Horizon.</p>
+
+        <div class="editions-grid">
+
+            <div class="editions-card">
+                <img src="sesto.jpg" alt="Sesto Elemento">
+
+                <h3>SESTO ELEMENTO</h3>
+
+                <p>Meta car for road racing.</p>
+            </div>
+
+            <div class="editions-card">
+                <img src="x5m.jpg" alt="BMW X5M">
+
+                <h3>BMW X5M</h3>
+
+                <p>Road and drag racing machine.</p>
+            </div>
+
+            <div class="editions-card">
+                <img src="beetle.webp" alt="Volkswagen Beetle">
+
+                <h3>VOLKSWAGEN BEETLE</h3>
+
+                <p>Beast at the drag.</p>
+            </div>
+
+        </div>
+    `;
+}
+else if (category === "rewards") {
+
+    display.innerHTML = `
+        <h2>ACCOLADE REWARDS</h2>
+
+        <p>Complete challenges and unlock Rewards.</p>
+
+        <div class="rewards-grid">
+
+            <div class="rewards-card">
+                <img src="jesko.jpg" alt="Koenisseg Jesko">
+
+                <h3>KOENISSEG JESKO</h3>
+
+                <p>The Fastest car in the game.</p>
+            </div>
+
+            <div class="rewards-card">
+                <img src="evija.jpg" alt="Lotus Evija">
+
+                <h3>LOTUS EVIJA</h3>
+
+                <p>A Drifting Machine.</p>
+            </div>
+
+            <div class="rewards-card">
+                <img src="viper.webp" alt="Dodge Viper AE">
+
+                <h3>DODGE VIPER AE</h3>
+
+                <p>Road and Street racing Beast.</p>
+            </div>
+
+        </div>
+    `;
+}
+
+        }
+
+    </script>
+    <br>
+    <br>
+    <br>
+<a href="https://forza.net/" style="font color: teal; font-size: 35px">For more Forza information Visit here</a>
+</body>
+</html>

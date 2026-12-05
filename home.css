@@ -1,0 +1,63 @@
+body {
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.75)),
+        url("background.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+header{
+	color: black;
+	word-spacing: 13px
+}
+/* STEP 2A — PAGE */
+
+body {
+    margin: 0;
+    background-color: #111;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+
+/* STEP 2B — HEADER */
+
+header {
+    background-color: #080808;
+    padding: 20px 40px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+}
+
+nav a:hover {
+    color: #ffcc00;
+}
+
+.choose-game-btn{
+	background-color: red;
+	color: white;
+	padding: 25px;
+	margin-bottom: 10px;
+	cursor: pointer;
+	transition: 0.3s
+}
+.choose-game-btn:hover{
+    transform: translateY(-8px);
+    border-radius: 15px;
+    border: 2px solid yellow
+}
